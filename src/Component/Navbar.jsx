@@ -1,9 +1,12 @@
 import React from "react";
+import logoimg from "../assets/logo.png";
+import { Link } from "react-router";
+import { FaGithub } from "react-icons/fa";
 
 const Navbar = () => {
   return (
-    <div className="navbar bg-base-100 shadow-sm mb-10">
-      <div className="navbar-start">
+    <div className="navbar bg-base-100 shadow-sm mb-10 ">
+      <div className="navbar-start lg:container">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
             <svg
@@ -22,57 +25,61 @@ const Navbar = () => {
               />{" "}
             </svg>
           </div>
-          <ul
+          <div
             tabIndex={0}
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
-            <li>
-              <a>Item 1</a>
-            </li>
-            <li>
-              <a>Parent</a>
-              <ul className="p-2">
-                <li>
-                  <a>Submenu 1</a>
-                </li>
-                <li>
-                  <a>Submenu 2</a>
-                </li>
-              </ul>
-            </li>
-            <li>
-              <a>Item 3</a>
-            </li>
-          </ul>
+            <Link to="/" className="px-5 hover:underline hover:text-[#632EE3]">
+              Home
+            </Link>
+            <Link
+              to="/Details"
+              className="px-5 hover:underline hover:text-[#632EE3]"
+            >
+              Apps
+            </Link>
+            <Link
+              to="/InstalledApp"
+              className="hover:underline hover:text-[#632EE3]"
+            >
+              Installation
+            </Link>
+          </div>
         </div>
-        <a className="btn btn-ghost text-xl">daisyUI</a>
+        <img
+          src={logoimg}
+          alt=""
+          className="lg:w-9 w-6 md:ml-[90px] ml-[-5px]"
+        />
+        <a className=" lg:text-xl text-sm text-[#9F62F2] px-2">HERO.IO</a>
       </div>
-      <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1">
-          <li>
-            <a>Item 1</a>
-          </li>
-          <li>
-            <details>
-              <summary>Parent</summary>
-              <ul className="p-2">
-                <li>
-                  <a>Submenu 1</a>
-                </li>
-                <li>
-                  <a>Submenu 2</a>
-                </li>
-              </ul>
-            </details>
-          </li>
-          <li>
-            <a>Item 3</a>
-          </li>
-        </ul>
+      <div className="navbar  hidden lg:flex">
+        <div className="menu menu-horizontal font-semibold text-[16px]">
+          <Link to="/" className="px-5 hover:underline hover:text-[#632EE3]">
+            Home
+          </Link>
+          <Link
+            to="/Details"
+            className="px-5 hover:underline hover:text-[#632EE3]"
+          >
+            Apps
+          </Link>
+          <Link
+            to="/InstalledApp"
+            className="hover:underline hover:text-[#632EE3]"
+          >
+            Installation
+          </Link>
+        </div>
       </div>
-      <div className="navbar-end">
-        <a className="btn">Button</a>
-      </div>
+      <Link
+        to="https://github.com/shammikabir/Hero_Apps"
+        className="btn bg-gradient-to-l from-[#632EE3] to-[#9F62F2] text-white md:mr-[90px] ml-[65px] md:btn-md btn-sm mx-auto"
+      >
+        {" "}
+        <FaGithub />
+        Contribute
+      </Link>
     </div>
   );
 };

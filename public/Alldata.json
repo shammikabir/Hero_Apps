@@ -1,178 +1,234 @@
 [
   {
+    "image": "/assets/demo-app (2).webp",
+    "title": "Forest",
+    "companyName": "Forest Inc.",
     "id": 1,
-    "name": "Modern Velvet Sofa",
-    "category": "Furniture",
-    "price": 520,
-    "material": "Velvet, Wood",
-    "dimensions": "84 x 35 x 33 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/tM7pbxwx/Modern-Velvet-Sofa.jpg",
-    "description": "A cozy velvet sofa with a modern design, ideal for living rooms."
+    "shortDesc": "Stay focused easily",
+    "description": "Forest helps you stay focused by planting virtual trees while you work. When you focus on your tasks, the tree grows. If you leave the app, the tree dies. You can track your progress daily, weekly, and monthly. The app encourages productivity by rewarding your focused time. Compete with friends and see their forest. Unlock new tree species as you achieve milestones. Set custom timers for different tasks. Sync across devices for seamless tracking. Receive gentle reminders to stay on task. Forest blends productivity with a fun gaming experience. Perfect for students, professionals, and anyone looking to avoid phone distractions. The app also helps reduce phone addiction. You can set challenges for yourself and stick to work routines. Forest motivates with a visual representation of progress. It is suitable for Pomodoro lovers. Track the hours you spend focused every day. Gain achievements and badges for milestones. Share your forest with friends and family. Integrates with Apple Health for daily activity tracking. Keep a log of past achievements to monitor improvements.",
+    "size": "450 MB",
+    "reviews": "23k",
+    "ratingAvg": 4.8,
+    "downloads": "120M",
+    "ratings": [
+      { "name": "1 star", "count": 50 },
+      { "name": "2 star", "count": 80 },
+      { "name": "3 star", "count": 150 },
+      { "name": "4 star", "count": 400 },
+      { "name": "5 star", "count": 1354 }
+    ]
   },
   {
+    "image": "/assets/demo-app (1).webp",
+    "title": "MusicWave",
+    "companyName": "BeatFlow Inc.",
     "id": 2,
-    "name": "Wooden Coffee Table",
-    "category": "Furniture",
-    "price": 230,
-    "material": "Oak Wood",
-    "dimensions": "40 x 22 x 18 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/B29xwj5b/Wooden-Coffee-Table.jpg",
-    "description": "Solid oak coffee table with smooth polish and rounded corners."
+    "shortDesc": "Stream your favorite music",
+    "description": "MusicWave is your ultimate music streaming app. Explore millions of songs across genres. Create playlists and share them with friends. Download your favorite tracks for offline listening. Discover trending hits and personalized recommendations. Follow artists and stay updated with new releases. High-quality audio playback for immersive experience. Curate your own library and organize songs. Seamless cross-device syncing ensures you never lose your tracks. Enjoy curated radio stations for every mood. Set sleep timers and wake up to music. Experience social features with music communities. The app provides lyrics for sing-along. Create collaborative playlists with friends. Discover podcasts and exclusive audio content. Explore artist profiles and upcoming concerts. Use dark mode for comfortable night listening. Adjust equalizer settings for personalized sound. Receive daily song recommendations. MusicWave is perfect for casual listeners and audiophiles alike. Never miss new hits with smart notifications.",
+    "size":"783 MB",
+    "reviews": "48k",
+    "ratingAvg": 4.7,
+    "downloads": "60M",
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 370 },
+      { "name": "4 star", "count": 740 },
+      { "name": "5 star", "count": 3290 }
+    ]
   },
   {
+    "image": "/assets/demo-app (4).webp",
+    "title": "TaskMaster",
+    "companyName": "FocusSoft",
     "id": 3,
-    "name": "Minimalist Floor Lamp",
-    "category": "Lighting",
-    "price": 120,
-    "material": "Metal, Fabric",
-    "dimensions": "60 x 12 x 12 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/cS6tVW1v/Minimalist-Floor-Lamp.jpg",
-    "description": "Soft ambient light with a clean, modern look for any corner."
+    "shortDesc": "Organize tasks easily",
+    "description": "TaskMaster is a powerful productivity tool that helps you manage your tasks efficiently. Create to-do lists and categorize tasks for better organization. Set priorities and deadlines to stay on track. Receive reminders to complete urgent tasks. Track your progress with detailed analytics. Collaborate with team members for shared projects. Add notes and attachments to tasks for clarity. Use recurring tasks for daily routines. Customize themes and interface for a personal touch. TaskMaster syncs across all your devices. It helps reduce stress by keeping your work organized. Ideal for students, professionals, and project managers. Integrate with calendar apps to visualize your schedule. Filter tasks by categories or deadlines. Set custom notifications to stay alert. Review completed tasks and gain insights. Organize tasks by projects or personal goals. Track long-term performance trends. TaskMaster empowers productivity through structured planning. Always have your tasks accessible anywhere. Suitable for both personal and professional use.",
+    "size": "322 MB",
+    "reviews": "12k",
+    "ratingAvg": 4.3,
+    "downloads": "130M",
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 110 },
+      { "name": "3 star", "count": 220 },
+      { "name": "4 star", "count": 390 },
+      { "name": "5 star", "count": 400 }
+    ]
   },
   {
+    "image": "/assets/demo-app (3).webp",
+    "title": "FitBuddy",
+    "companyName": "ActiveLife",
     "id": 4,
-    "name": "Industrial Pendant Light",
-    "category": "Lighting",
-    "price": 180,
-    "material": "Iron",
-    "dimensions": "15 x 15 x 12 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/mFzfzj8x/Industrial-Pendant-Light.jpg",
-    "description": "Rustic industrial pendant light perfect for dining areas."
+    "shortDesc": "Track your workouts",
+    "description": "FitBuddy is your personal fitness companion that helps you stay healthy and active. Track workouts, steps, and calories burned daily. Set fitness goals and monitor your progress. Choose from a variety of workouts for strength, cardio, and flexibility. Receive tips and personalized plans based on your performance. Join challenges and compete with friends for motivation. Log your meals and track nutrition. Sync with wearables and smart devices. Get reminders to stay active and hydrated. Monitor sleep patterns and wellness. FitBuddy provides insights to improve your health gradually. Perfect for beginners and fitness enthusiasts. View your progress in detailed graphs. Access video tutorials for proper exercise form. Track heart rate and other health metrics. Set custom workout schedules. Connect with fitness communities for support. Earn badges and achievements for milestones. Receive daily health tips and recommendations. Stay consistent and motivated over time.",
+    "size": "605 MB",
+    "reviews": "54k",
+    "ratingAvg": 4.6,
+    "downloads": "20M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 180 },
+      { "name": "3 star", "count": 310 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 3810 }
+    ]
   },
   {
+    "image": "/assets/demo-app (5).webp",
+    "title": "RecipeBook",
+    "companyName": "Cookify",
     "id": 5,
-    "name": "Abstract Wall-Art Canvas",
-    "category": "Wall-Art",
-    "price": 95,
-    "material": "Canvas, Acrylic",
-    "dimensions": "30 x 40 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/whmfKyvZ/Abstract-Wall-Art-Canvas.jpg",
-    "description": "A hand-painted abstract art piece to elevate your room\u2019s vibe."
+    "shortDesc": "Delicious recipes daily",
+    "description": "RecipeBook is the perfect app for cooking enthusiasts. Discover thousands of recipes from all over the world. Save your favorite recipes for quick access. Follow step-by-step cooking instructions. Add your own recipes and share with friends. Browse recipes by ingredients, cuisine, or difficulty. Track your cooking history and achievements. Watch video tutorials for complex dishes. Plan weekly meal schedules efficiently. Receive nutritional information for each recipe. Get tips for meal prep and storage. Filter recipes by dietary preferences like vegan or gluten-free. Create shopping lists from recipes instantly. Share your creations on social media. Engage with a community of fellow food lovers. Rate and review recipes for others to see. Try seasonal and trending recipes. Receive daily recipe recommendations. Perfect for beginners and expert chefs alike. Explore curated collections and featured dishes.",
+    "size": "553 MB",
+    "reviews": "28k",
+    "ratingAvg": 4.4,
+    "downloads": "13M",
+    "ratings": [
+      { "name": "1 star", "count": 150 },
+      { "name": "2 star", "count": 180 },
+      { "name": "3 star", "count": 290 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1480 }
+    ]
   },
   {
+    "image": "/assets/demo-app (6).webp",
+    "title": "Learnify",
+    "companyName": "EduSmart",
     "id": 6,
-    "name": "Nature Landscape Frame",
-    "category": "Wall-Art",
-    "price": 85,
-    "material": "Canvas, Wooden Frame",
-    "dimensions": "28 x 36 in",
-    "stock": false,
-    "image": "https://i.ibb.co.com/bMFCPWW4/Nature-Landscape-Frame.jpg",
-    "description": "Scenic nature view framed in premium wood."
+    "shortDesc": "Learn new skills",
+    "description": "Learnify makes learning easy and engaging. Explore courses in technology, arts, languages, and more. Track your progress with interactive quizzes. Earn certificates for completed courses. Watch video lectures and download materials. Join live sessions with instructors. Participate in discussion forums to clarify doubts. Set learning goals and get reminders. Create your own study schedule for consistency. Access resources offline for convenience. Get personalized course recommendations. Review past lessons anytime for reinforcement. Engage in project-based learning for practical knowledge. Follow trending courses and top instructors. Test your skills with challenges and assignments. Sync progress across all devices. Connect with peers and study groups. Celebrate achievements and milestones. Learnify turns learning into a fun habit. Ideal for students, professionals, and lifelong learners.",
+    "size": "724 MB",
+    "reviews": "89k",
+    "ratingAvg": 4.8,
+    "downloads":"40M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 300 },
+      { "name": "3 star", "count": 450 },
+      { "name": "4 star", "count": 1100 },
+      { "name": "5 star", "count": 6850 }
+    ]
   },
+
+  
   {
+    "image": "/assets/1723035643350.jfif",
+    "title": "TravelMate",
+    "companyName": "Wanderlust Co.",
     "id": 7,
-    "name": "Wool Area Rug",
-    "category": "Rugs",
-    "price": 260,
-    "material": "100% Wool",
-    "dimensions": "8 x 10 ft",
-    "stock": true,
-    "image": "https://i.ibb.co.com/DDzxZdW0/Wool-Area-Rug.jpg",
-    "description": "Handwoven wool rug with geometric patterns."
+    "shortDesc": "Plan trips easily",
+    "description": "TravelMate is your ultimate travel companion. Plan trips with detailed itineraries and maps. Discover hidden gems and popular destinations. Book flights, hotels, and local transport directly. Track your travel expenses for budgeting. Receive travel tips and safety alerts. Save favorite destinations for future reference. Get personalized recommendations based on your preferences. Share your trips and experiences with friends. Use offline maps and guides when traveling abroad. Track weather and local events for better planning. Join travel communities for advice and stories. Create photo albums for memories. Get reminders for bookings and check-ins. Explore cultural events and local cuisine. Receive language tips and translations. Set travel goals and track progress. TravelMate helps organize documents and tickets. Plan weekend getaways or long vacations effortlessly. It turns travel planning into a fun experience.",
+    "size": "355 MB",
+    "reviews": "32k",
+    "ratingAvg": 4.6,
+    "downloads": "34M",
+    "ratings": [
+      { "name": "1 star", "count": 120 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 800 },
+      { "name": "5 star", "count": 1930 }
+    ]
   },
   {
+    "image": "/assets/vyH4MBKLQSO86fvfIXkeaQ.webp",
+    "title": "NotePlus",
+    "companyName": "SmartNotes",
     "id": 8,
-    "name": "Round Cotton Rug",
-    "category": "Rugs",
-    "price": 150,
-    "material": "Cotton",
-    "dimensions": "6 ft diameter",
-    "stock": true,
-    "image": "https://i.ibb.co.com/Fkx0y6hq/Round-Cotton-Rug.jpg",
-    "description": "Soft cotton rug that fits perfectly in reading corners."
+    "shortDesc": "Take notes quickly",
+    "description": "NotePlus is a simple yet powerful note-taking app. Create text, audio, and image notes easily. Organize notes in folders and categories. Sync across devices for seamless access. Set reminders for important tasks and ideas. Use tags to quickly find notes. Protect sensitive notes with a password or fingerprint. Collaborate on notes with friends or colleagues. Record lectures or meetings and attach audio notes. Convert handwritten notes to digital format. Customize themes and layouts for personalization. Search notes with keywords efficiently. Create checklists and task lists. Add links and attachments to enrich notes. Backup notes automatically to cloud storage. Use widgets for quick access to notes. Share notes via email or messaging apps. Track changes with version history. NotePlus enhances productivity and creativity. Perfect for students, professionals, and writers.",
+    "size": "357 MB",
+    "reviews": "41k",
+    "ratingAvg": 4.5,
+    "downloads": "18M",
+    "ratings": [
+      { "name": "1 star", "count": 90 },
+      { "name": "2 star", "count": 120 },
+      { "name": "3 star", "count": 310 },
+      { "name": "4 star", "count": 950 },
+      { "name": "5 star", "count": 2630 }
+    ]
   },
   {
+    "image": "/assets/150x150bb.jpg",
+    "title": "DailyYoga",
+    "companyName": "ZenWellness",
     "id": 9,
-    "name": "Classic Armchair",
-    "category": "Furniture",
-    "price": 320,
-    "material": "Leather, Wood",
-    "dimensions": "36 x 34 x 38 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/LDSXGkMN/Classic-Armchair.jpg",
-    "description": "Elegant leather armchair with classic wooden legs."
+    "shortDesc": "Practice yoga daily",
+    "description": "DailyYoga is your personal yoga guide for a healthier lifestyle. Follow guided yoga routines for flexibility and strength. Choose sessions for beginners, intermediate, or advanced users. Track your daily practice and progress. Set goals for weight loss, stress relief, or fitness. Get detailed instructions for proper postures. Access video tutorials for each pose. Schedule reminders for consistent practice. Track breathing and mindfulness exercises. Connect with a global yoga community for support. Join challenges and earn achievements. Integrate meditation sessions for complete wellness. Log your yoga hours and monitor improvement. Receive tips for better sleep and posture. Personalize routines based on time and difficulty. Follow seasonal and thematic programs. Use offline mode for convenience. DailyYoga encourages holistic mental and physical health. Perfect for all age groups. Experience stress reduction and mental clarity.",
+    "size": "834 MB",
+    "reviews": "37k",
+    "ratingAvg": 4.7,
+    "downloads": "28M",
+    "ratings": [
+      { "name": "1 star", "count": 100 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 900 },
+      { "name": "5 star", "count": 2320 }
+    ]
   },
   {
+    "image": "/assets/TIME.COM-Weather-apps.webp",
+    "title": "WeatherNow",
+    "companyName": "ClimateTech",
     "id": 10,
-    "name": "Wall Mirror with Frame",
-    "category": "Wall-Art",
-    "price": 110,
-    "material": "Glass, Metal Frame",
-    "dimensions": "24 x 36 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/yBZ11W7x/Wall-Mirror-with-Frame.jpg",
-    "description": "Decorative wall mirror that adds brightness and space."
+    "shortDesc": "Live weather updates",
+    "description": "WeatherNow is a reliable weather forecasting app. Get real-time weather updates for your location. Check temperature, humidity, wind speed, and UV index. Track hourly, daily, and weekly forecasts. Get severe weather alerts and notifications. Access interactive weather maps for better visualization. Monitor air quality and pollen levels. Plan trips or outdoor activities efficiently. Customize the dashboard with favorite locations. Use widgets for instant weather information. Explore seasonal weather trends and patterns. Receive sunrise, sunset, and moon phase information. Monitor rainfall and storm probabilities. Get detailed weather news and insights. View radar images and satellite maps. Track historical weather data. Share weather updates with friends and family. Set reminders for weather-sensitive tasks. WeatherNow ensures you are always prepared. Perfect for commuters, travelers, and outdoor enthusiasts.",
+    "size": "483 MB",
+    "reviews": "56k",
+    "ratingAvg": 4.6,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": 140 },
+      { "name": "2 star", "count": 150 },
+      { "name": "3 star", "count": 400 },
+      { "name": "4 star", "count": 1100 },
+      { "name": "5 star", "count": 3810 }
+    ]
   },
   {
+    "image": "/assets/apps.57486.21b85164-8309-482d-affd-8beb8d39a3b0.2598e38c-393f-4418-8c17-b8ca2c18e025.161a15ca-44a1-4250-82ea-9c61737ae541.png",
+    "title": "MindJournal",
+    "companyName": "ReflectiveApps",
     "id": 11,
-    "name": "Bamboo Pendant Lamp",
-    "category": "Lighting",
-    "price": 160,
-    "material": "Bamboo",
-    "dimensions": "14 x 14 x 10 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/8ts06FR/Bamboo-Pendant-Lamp.jpg",
-    "description": "Eco-friendly bamboo pendant that gives a warm rustic glow."
+    "shortDesc": "Daily journaling habit",
+    "description": "MindJournal helps you reflect and track your thoughts daily. Create private journal entries with text, images, or audio. Organize entries by date, tags, or moods. Set reminders to write consistently. Track your emotional trends over time. Add prompts to inspire self-reflection. Protect your journal with password or fingerprint. Export entries to PDF or cloud storage. Participate in guided journaling challenges. Review past entries to see progress. Create multiple journals for different purposes. Attach photos or sketches for creative expression. Sync across devices for seamless journaling. Track gratitude and mindfulness exercises. Use analytics to understand patterns in your thoughts. Share selected entries anonymously with the community. Set writing streaks and goals. Reflective insights help improve mental clarity. MindJournal is ideal for stress relief and personal growth.",
+    "size": "404 MB",
+    "reviews": "28k",
+    "ratingAvg": 4.5,
+    "downloads": "19M",
+    "ratings": [
+      { "name": "1 star", "count": 80 },
+      { "name": "2 star", "count": 100 },
+      { "name": "3 star", "count": 200 },
+      { "name": "4 star", "count": 700 },
+      { "name": "5 star", "count": 1720 }
+    ]
   },
   {
+    "image": "/assets/photo.png",
+    "title": "PhotoEdit Pro",
+    "companyName": "SnapWorks",
     "id": 12,
-    "name": "Modern Bookshelf",
-    "category": "Furniture",
-    "price": 410,
-    "material": "Engineered Wood",
-    "dimensions": "70 x 28 x 12 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/0ycx275M/Modern-Bookshelf.jpg",
-    "description": "Spacious modern bookshelf with 5 adjustable shelves."
-  },
-  {
-    "id": 13,
-    "name": "Handcrafted Wall Hanging",
-    "category": "Wall-Art",
-    "price": 75,
-    "material": "Cotton Rope",
-    "dimensions": "28 x 40 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/Q70mQK9S/Handcrafted-Wall-Hanging.jpg",
-    "description": "Beautiful boho-style wall hanging for cozy spaces."
-  },
-  {
-    "id": 14,
-    "name": "Persian Pattern Rug",
-    "category": "Rugs",
-    "price": 320,
-    "material": "Silk Blend",
-    "dimensions": "9 x 12 ft",
-    "stock": true,
-    "image": "https://i.ibb.co.com/8LD3HbNH/Persian-Pattern-Rug.jpg",
-    "description": "Luxurious Persian rug with hand-tufted details."
-  },
-  {
-    "id": 15,
-    "name": "Tripod Standing Lamp",
-    "category": "Lighting",
-    "price": 210,
-    "material": "Wood, Linen Shade",
-    "dimensions": "58 x 16 x 16 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/p74Hdyv/Tripod-Standing-Lamp.jpg",
-    "description": "Contemporary tripod lamp for a minimalist living area."
-  },
-  {
-    "id": 16,
-    "name": "Marble Top Table",
-    "category": "Furniture",
-    "price": 270,
-    "material": "Marble, Iron Base",
-    "dimensions": "24 x 24 x 20 in",
-    "stock": true,
-    "image": "https://i.ibb.co.com/hxYFvcLt/Marble-Top-Table.jpg",
-    "description": "Elegant side table with a white marble top and gold base."
+    "shortDesc": "Edit photos professionally",
+    "description": "PhotoEdit Pro is a powerful photo editing tool for professionals and hobbyists. Apply filters, effects, and adjustments with precision. Crop, rotate, and resize images effortlessly. Remove unwanted objects or blemishes with smart tools. Adjust brightness, contrast, and saturation easily. Use layers and blending modes for creative editing. Add text, stickers, and frames to images. Batch edit multiple photos for efficiency. Save projects in high resolution. Share edited images directly on social media. Explore creative templates and presets. Access tutorials for advanced techniques. Use selective editing for parts of images. Customize brushes and masks for precision. Apply color grading to enhance mood. Export in multiple formats including PNG and JPEG. Maintain an organized gallery of projects. Integrate with cloud storage for backup. PhotoEdit Pro empowers creativity and professional results. Perfect for photographers and designers.",
+    "size": "957 MB",
+    "reviews": "21k",
+    "ratingAvg": 4.7,
+    "downloads": "48M",
+    "ratings": [
+      { "name": "1 star", "count": 220 },
+      { "name": "2 star", "count": 200 },
+      { "name": "3 star", "count": 450 },
+      { "name": "4 star", "count": 1200 },
+      { "name": "5 star", "count": 3130 }
+    ]
   }
 ]
+
+

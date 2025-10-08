@@ -1,2 +1,10 @@
 @import "tailwindcss";
 @plugin "daisyui";
+
+.container {
+  margin-left: 90px;
+  margin-right: 90px;
+}
+body {
+  background: #fafafa;
+}

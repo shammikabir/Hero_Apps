@@ -1,30 +1,34 @@
 import React from "react";
+import { Link } from "react-router";
+import { RiDownload2Fill } from "react-icons/ri";
+import { FaStar } from "react-icons/fa";
+import AppDetails from "../Pages/AppDetails";
 
-const Card = ({ productCard }) => {
-  const { name, category, price } = productCard;
+const Card = ({ apps }) => {
+  const { title, shortDesc, ratingAvg, downloads, image, id } = apps;
 
   return (
     <div>
-      {/* <h2>{id}</h2> */}
-      <div className="card bg-base-100 w-96 shadow-sm">
-        <figure>
-          <img
-            src="https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"
-            alt="Shoes"
-          />
-        </figure>
-        <div className="card-body">
-          <h2 className="card-title">
-            {name}
-            <div className="badge badge-secondary">{price}</div>
-          </h2>
-          <p>{category}</p>
-          <div className="card-actions justify-end">
-            <div className="badge badge-outline">Fashion</div>
-            <div className="badge badge-outline">Products</div>
+      <Link
+        to={`/AppDetails/${id}`}
+        className="card shadow border border-gray-200 bg-white"
+      >
+        <div className="p-4">
+          <img src={image} alt="" className="w-full h-[300px]" />
+          <p className="mt-3 mb-4 font-semibold text-[18px]">
+            {title} : {shortDesc}
+          </p>
+          <div className="flex justify-between items-center">
+            <p className="border flex items-center gap-2 border-gray-200 bg-blue-50 px-3 text-blue-600">
+              <RiDownload2Fill /> {downloads}
+            </p>
+            <p className="text-[15px] flex justify-center items-center gap-1 text-orange-500 bg-orange-50 px-2">
+              {" "}
+              <FaStar /> {ratingAvg}
+            </p>
           </div>
         </div>
-      </div>
+      </Link>
     </div>
   );
 };
