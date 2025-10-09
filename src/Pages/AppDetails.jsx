@@ -28,6 +28,7 @@ const AppDetails = () => {
     description,
   } = app;
 
+  //  installed app functionality and add localstorage........................
   const handleInstalledApp = () => {
     const existingList = JSON.parse(localStorage.getItem("Installed"));
     let updatedList = [];
@@ -40,6 +41,8 @@ const AppDetails = () => {
     }
     localStorage.setItem("Installed", JSON.stringify(updatedList));
   };
+
+  //........ ....................................................................
   return (
     <div className="flex flex-wrap gap-6 md:mx-28 mx-10 mt-20 ">
       <img src={image} alt="" className="w-[250px] mt-4 " />
