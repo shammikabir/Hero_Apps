@@ -13,7 +13,7 @@ const Card = ({ apps }) => {
         to={`/AppDetails/${id}`}
         className="card shadow border border-gray-200 bg-white"
       >
-        <div className="p-4">
+        <div className="p-5">
           <img src={image} alt="" className="w-full h-[300px]" />
           <p className="mt-3 mb-4 font-semibold text-[18px]">
             {title} : {shortDesc}

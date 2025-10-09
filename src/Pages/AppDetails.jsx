@@ -8,18 +8,29 @@ import RatingsChart from "../Component/RatingsChart";
 import LoadingSpinner from "../Component/loadingSpinner";
 import Swal from "sweetalert2";
 import withReactContent from "sweetalert2-react-content";
+import ErrorAppPage from "./ErrorAppPage";
 
 const AppDetails = () => {
   const { id } = useParams();
   const { apps, loading } = useCustomHook();
   const [isDisabled, setDisable] = useState(false);
-  const app = apps.find((p) => p.id === Number(id));
   const MySwal = withReactContent(Swal);
+
+  //  loading
+  if (loading) return <LoadingSpinner></LoadingSpinner>;
+
+  if (!apps || apps.length === 0) return <ErrorAppPage></ErrorAppPage>;
+  const app = apps.find((p) => p.id === Number(id));
+
+  if (!app) {
+    return <ErrorAppPage></ErrorAppPage>;
+  }
+
   // if (!app) {
   //   return <p>Loading or App not found...</p>;
   // }
   // button disable functionality
-  if (loading) return <LoadingSpinner></LoadingSpinner>;
+
   if (!apps || apps.length === 0) return <p>No apps found</p>;
   const {
     title,
@@ -110,6 +121,7 @@ const AppDetails = () => {
       <div className="mt-5 h-[1px] bg-gray-400 w-full"></div>
       <h1 className="font-semibold text-2xl mb-2">Description</h1>
       <p className="text-gray-600">{description}</p>
+      <ErrorAppPage></ErrorAppPage>
     </div>
   );
 };

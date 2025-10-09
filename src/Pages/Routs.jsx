@@ -33,7 +33,6 @@ export const router = createBrowserRouter([
       {
         path: "/AppDetails/:id",
         Component: AppDetails,
-        // errorElement: ErrorAppPage,
       },
     ],
   },

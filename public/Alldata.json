@@ -228,6 +228,121 @@
       { "name": "4 star", "count": 1200 },
       { "name": "5 star", "count": 3130 }
     ]
+  },
+
+  {
+    "image": "/assets/ilstr-2.png",
+    "title": "BudgetWise",
+    "companyName": "FinSmart",
+    "id": 13,
+    "shortDesc": "Track expenses smartly",
+    "description": "BudgetWise helps you manage your personal finances effortlessly. Track income, expenses, and savings all in one place. Create monthly budgets and get alerts when you overspend. Categorize expenses to understand spending habits. Visualize your financial health with charts and graphs. Sync with your bank accounts for automatic updates. Set savings goals for travel, education, or emergencies. Export reports for tax or accounting purposes. Receive personalized money-saving tips. Manage recurring bills and subscriptions easily. BudgetWise ensures complete control over your finances. Get reminders for upcoming payments. Secure your data with encryption and password protection. Access your data across all devices seamlessly. Ideal for individuals, families, and small business owners.",
+    "size": "420 MB",
+    "reviews": "46k",
+    "ratingAvg": 4.6,
+    "downloads": "24M",
+    "ratings": [
+      { "name": "1 star", "count": 110 },
+      { "name": "2 star", "count": 130 },
+      { "name": "3 star", "count": 250 },
+      { "name": "4 star", "count": 760 },
+      { "name": "5 star", "count": 2110 }
+    ]
+  },
+  {
+    "image": "/assets/OIP.jfif",
+    "title": "LangLearn",
+    "companyName": "LinguaTech",
+    "id": 14,
+    "shortDesc": "Learn languages interactively",
+    "description": "LangLearn makes language learning engaging and fun. Master vocabulary, grammar, and pronunciation with AI-powered lessons. Practice real-life conversations using voice recognition. Track your daily progress and achievements. Compete with friends to stay motivated. Access offline lessons anytime. Learn from native speakers through audio and video sessions. Customize your learning pace and difficulty level. Receive instant feedback on pronunciation and grammar. Explore culture-based lessons for deeper understanding. LangLearn supports over 25 global languages. Get daily word challenges to build consistency. Earn certificates for each course completed. Ideal for students, travelers, and professionals seeking language fluency.",
+    "size": "612 MB",
+    "reviews": "67k",
+    "ratingAvg": 4.8,
+    "downloads": "85M",
+    "ratings": [
+      { "name": "1 star", "count": 180 },
+      { "name": "2 star", "count": 210 },
+      { "name": "3 star", "count": 420 },
+      { "name": "4 star", "count": 980 },
+      { "name": "5 star", "count": 4410 }
+    ]
+  },
+  {
+    "image": "/assets/health.jpg",
+    "title": "HealthMate",
+    "companyName": "WellTech",
+    "id": 15,
+    "shortDesc": "Monitor your health daily",
+    "description": "HealthMate is your all-in-one health and wellness tracker. Record your daily steps, calories, and heart rate. Track blood pressure, glucose, and sleep quality. Get personalized health tips from medical experts. Sync data with smartwatches and fitness bands. Set goals for weight loss or muscle gain. Receive reminders for medicine and hydration. Analyze health reports weekly and monthly. Track menstrual cycles and overall well-being. HealthMate also includes guided meditation and breathing exercises. Stay updated with fitness challenges and rewards. Connect with doctors via online consultation. Maintain privacy with encrypted health records. Ideal for all ages to maintain a balanced and active lifestyle.",
+    "size": "785 MB",
+    "reviews": "52k",
+    "ratingAvg": 4.7,
+    "downloads": "64M",
+    "ratings": [
+      { "name": "1 star", "count": 160 },
+      { "name": "2 star", "count": 190 },
+      { "name": "3 star", "count": 360 },
+      { "name": "4 star", "count": 890 },
+      { "name": "5 star", "count": 3110 }
+    ]
+  },
+  {
+    "image": "/assets/book.jfif",
+    "title": "BookVerse",
+    "companyName": "Readify",
+    "id": 16,
+    "shortDesc": "Read and share e-books",
+    "description": "BookVerse offers an endless library of e-books, magazines, and audiobooks. Discover trending titles or explore classics. Create your personalized reading list. Highlight and take notes while reading. Sync bookmarks across all your devices. Listen to audiobooks offline while traveling. Join book clubs and discussions to share opinions. Get personalized recommendations based on your interests. Adjust fonts, colors, and brightness for a comfortable reading experience. Track your reading progress with detailed analytics. BookVerse also features author interviews and reviews. Download books for offline reading. Share favorite quotes with friends. Perfect for book lovers and lifelong learners.",
+    "size": "680 MB",
+    "reviews": "74k",
+    "ratingAvg": 4.6,
+    "downloads": "90M",
+    "ratings": [
+      { "name": "1 star", "count": 210 },
+      { "name": "2 star", "count": 180 },
+      { "name": "3 star", "count": 390 },
+      { "name": "4 star", "count": 910 },
+      { "name": "5 star", "count": 4380 }
+    ]
+  },
+  {
+    "image": "/assets/unnamed.png",
+    "title": "ShopSmart",
+    "companyName": "Dealify",
+    "id": 17,
+    "shortDesc": "Find best shopping deals",
+    "description": "ShopSmart helps you save money with exclusive deals and discounts. Compare prices from top e-commerce sites instantly. Track product prices and get notified of drops. Browse trending items and customer favorites. Add items to your wishlist for quick access. Scan barcodes to find cheaper alternatives. Earn cashback and loyalty rewards. Shop securely with multiple payment options. Filter products by brand, rating, and price. Receive daily deals curated for your interests. ShopSmart ensures a smooth and enjoyable shopping experience. Stay updated with flash sales and seasonal offers. Perfect for smart buyers looking for great savings.",
+    "size": "534 MB",
+    "reviews": "83k",
+    "ratingAvg": 4.5,
+    "downloads": "150M",
+    "ratings": [
+      { "name": "1 star", "count": 240 },
+      { "name": "2 star", "count": 210 },
+      { "name": "3 star", "count": 470 },
+      { "name": "4 star", "count": 1150 },
+      { "name": "5 star", "count": 4820 }
+    ]
+  },
+  {
+    "image": "/assets/headspace-1.webp",
+    "title": "CalmSpace",
+    "companyName": "MindEase",
+    "id": 18,
+    "shortDesc": "Meditate and relax",
+    "description": "CalmSpace is designed to reduce stress and improve focus through guided meditation. Explore breathing exercises, mindfulness sessions, and sleep stories. Choose from short sessions or long relaxation programs. Track your mood and emotional progress. Receive personalized meditation plans daily. Listen to calming nature sounds and soft music. Set bedtime reminders for better sleep. Join community challenges to build consistency. View statistics to track mental wellness over time. Download sessions for offline use. CalmSpace helps you build a peaceful and focused mindset. Ideal for students, professionals, and anyone seeking mental clarity.",
+    "size": "496 MB",
+    "reviews": "65k",
+    "ratingAvg": 4.8,
+    "downloads": "70M",
+    "ratings": [
+      { "name": "1 star", "count": 130 },
+      { "name": "2 star", "count": 160 },
+      { "name": "3 star", "count": 310 },
+      { "name": "4 star", "count": 950 },
+      { "name": "5 star", "count": 5110 }
+    ]
   }
 ]
 

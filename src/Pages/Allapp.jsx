@@ -4,6 +4,7 @@ import Card from "../Card/card";
 import { IoSearch } from "react-icons/io5";
 import SkeletonLoader from "../Component/SkeletonLoader";
 import LoadingSpinner from "../Component/loadingSpinner";
+import ErrorAppPage from "./ErrorAppPage";
 const Allapp = () => {
   const { apps, loading } = useCustomHook();
   const [search, setsearch] = useState("");
@@ -38,8 +39,9 @@ const Allapp = () => {
         </p>
       </div>
       <div>
-        <div className="flex  justify-between md:mx-32 mx-4 font-semibold text-xl mb-5 mt-20">
+        <div className="flex  justify-between md:mx-35 mx-4 font-semibold text-xl mb-5 mt-20">
           <h2>({searchedApp.length}) Apps found</h2>
+
           {
             <label className="input ">
               <IoSearch className="text-gray-400 mt-1 w-[18px]" />
