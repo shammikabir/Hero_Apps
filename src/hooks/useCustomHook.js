@@ -8,13 +8,12 @@ const useCustomHook = () => {
 
   useEffect(() => {
     setLoading(true);
-    axios("/Alldata.json")
+    axios("../Alldata.json")
       .then((res) => {
-        console.log("✅ Fetched data:", res.data); // এখানে data দেখা যাবে
         setapps(res.data);
       })
       .catch((err) => {
-        console.error("❌ Error fetching data:", err);
+        console.error(" Error fetching data:", err);
         setError(err);
       })
       .finally(() => setLoading(false));

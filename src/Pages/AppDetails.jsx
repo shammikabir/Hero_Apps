@@ -4,16 +4,18 @@ import useCustomHook from "../hooks/useCustomHook";
 import { useParams } from "react-router";
 import ratingimg from "../assets/icon-ratings.png";
 import reviewimg from "../assets/icon-review.png";
+import RatingsChart from "../Component/RatingsChart";
 
 const AppDetails = () => {
   const { id } = useParams();
   const { apps, loading } = useCustomHook();
   const app = apps.find((p) => p.id === Number(id));
-  console.log(app);
+
   // if (!app) {
   //   return <p>Loading or App not found...</p>;
   // }
   if (loading) return <p>Loading.......</p>;
+  if (!apps || apps.length === 0) return <p>No apps found</p>;
   const {
     title,
     shortDesc,
@@ -23,8 +25,21 @@ const AppDetails = () => {
     reviews,
     image,
     size,
+    description,
   } = app;
 
+  const handleInstalledApp = () => {
+    const existingList = JSON.parse(localStorage.getItem("Installed"));
+    let updatedList = [];
+    if (existingList) {
+      const isDuplicate = existingList.some((p) => p.id === app.id);
+      if (isDuplicate) return alert("Sorry vai");
+      updatedList = [...existingList, app];
+    } else {
+      updatedList.push(app);
+    }
+    localStorage.setItem("Installed", JSON.stringify(updatedList));
+  };
   return (
     <div className="flex flex-wrap gap-6 md:mx-28 mx-10 mt-20 ">
       <img src={image} alt="" className="w-[250px] mt-4 " />
@@ -55,11 +70,21 @@ const AppDetails = () => {
             <p className="text-3xl font-bold">{reviews}</p>
           </div>
         </div>
-        <button className="btn mt-5 bg-[#00D390] text-white">
+        <button
+          onClick={handleInstalledApp}
+          className="btn mt-5 bg-[#00D390] text-white"
+        >
           Install Now <span>({size})</span>
         </button>
       </div>
       <div className="mt-5 h-[1px] bg-gray-400 w-full"></div>
+      <div>
+        <h1 className="font-semibold text-2xl mb-5">Ratings</h1>
+        <RatingsChart></RatingsChart>
+      </div>
+      <div className="mt-5 h-[1px] bg-gray-400 w-full"></div>
+      <h1 className="font-semibold text-2xl mb-2">Description</h1>
+      <p className="text-gray-600">{description}</p>
     </div>
   );
 };
