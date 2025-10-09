@@ -19,7 +19,15 @@ const useCustomHook = () => {
       .finally(() => setLoading(false));
   }, []);
 
-  return { apps, loading, error };
+  const handleNavigation = (navigate, path) => {
+    setLoading(true);
+    setTimeout(() => {
+      navigate(path);
+      setLoading(false);
+    }, 150);
+  };
+
+  return { apps, loading, error, handleNavigation };
 };
 
 export default useCustomHook;

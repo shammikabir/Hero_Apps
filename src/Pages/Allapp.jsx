@@ -3,38 +3,57 @@ import useCustomHook from "../hooks/useCustomHook";
 import Card from "../Card/card";
 import { IoSearch } from "react-icons/io5";
 import SkeletonLoader from "../Component/SkeletonLoader";
+import LoadingSpinner from "../Component/loadingSpinner";
 const Allapp = () => {
   const { apps, loading } = useCustomHook();
   const [search, setsearch] = useState("");
+  const [searchLoading, setSearchLoading] = useState(false);
+
+  const handleSearch = (e) => {
+    const value = e.target.value;
+    setsearch(value);
+    setSearchLoading(true);
+
+    // Clear previous timeout if exists
+    if (window.searchTimeout) clearTimeout(window.searchTimeout);
+
+    // Set new timeout
+    window.searchTimeout = setTimeout(() => {
+      setSearchLoading(false);
+    }, 200);
+  };
+
   const term = search.trim().toLocaleLowerCase();
   const searchedApp = term
     ? apps.filter((app) => app.title.toLocaleLowerCase().includes(term))
     : apps;
   return (
     <div>
-      <div className="text-center">
-        <h1 className="text-[55px] font-semibold">Our All Applications</h1>
-        <p className="text-gray-400">
+      <div className="text-center md:mx-0 mx-4">
+        <h1 className="md:text-[55px] text-5xl font-semibold">
+          Our All Applications
+        </h1>
+        <p className="text-gray-400 mt-4">
           Explore All Apps on the Market developed by us. We code for Millions
         </p>
       </div>
       <div>
-        <div className="flex justify-between md:mx-32 mx-4 font-semibold text-xl mb-5 mt-20">
+        <div className="flex  justify-between md:mx-32 mx-4 font-semibold text-xl mb-5 mt-20">
           <h2>({searchedApp.length}) Apps found</h2>
           {
             <label className="input ">
               <IoSearch className="text-gray-400 mt-1 w-[18px]" />
               <input
                 value={search}
-                onChange={(e) => setsearch(e.target.value)}
+                onChange={handleSearch}
                 type="search"
                 placeholder="Search Apps"
               />
             </label>
           }
         </div>
-        {loading ? (
-          <SkeletonLoader count={1} />
+        {loading || searchLoading ? (
+          <LoadingSpinner></LoadingSpinner>
         ) : (
           <div className="grid md:grid-cols-3  grid-cols-1 gap-5 md:mx-32 mx-4">
             {searchedApp.map((apps) => (

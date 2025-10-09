@@ -1,7 +1,7 @@
 import React from "react";
 import errorImg from "../assets/error-404.png";
 import Navbar from "../Component/Navbar";
-import Footer from "../Component/footer/Footer";
+import Footer from "../Component/Footer";
 import { Link } from "react-router";
 import Home from "./Home";
 

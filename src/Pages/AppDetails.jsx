@@ -1,20 +1,25 @@
-import React from "react";
+import React, { useState } from "react";
 import downloadimg from "../assets/icon-downloads.png";
 import useCustomHook from "../hooks/useCustomHook";
 import { useParams } from "react-router";
 import ratingimg from "../assets/icon-ratings.png";
 import reviewimg from "../assets/icon-review.png";
 import RatingsChart from "../Component/RatingsChart";
+import LoadingSpinner from "../Component/loadingSpinner";
+import Swal from "sweetalert2";
+import withReactContent from "sweetalert2-react-content";
 
 const AppDetails = () => {
   const { id } = useParams();
   const { apps, loading } = useCustomHook();
+  const [isDisabled, setDisable] = useState(false);
   const app = apps.find((p) => p.id === Number(id));
-
+  const MySwal = withReactContent(Swal);
   // if (!app) {
   //   return <p>Loading or App not found...</p>;
   // }
-  if (loading) return <p>Loading.......</p>;
+  // button disable functionality
+  if (loading) return <LoadingSpinner></LoadingSpinner>;
   if (!apps || apps.length === 0) return <p>No apps found</p>;
   const {
     title,
@@ -34,12 +39,26 @@ const AppDetails = () => {
     let updatedList = [];
     if (existingList) {
       const isDuplicate = existingList.some((p) => p.id === app.id);
-      if (isDuplicate) return alert("Sorry vai");
+      if (isDuplicate) {
+        MySwal.fire({
+          icon: "error",
+          title: "This app is already installed!",
+          showConfirmButton: true,
+        });
+        return;
+      }
       updatedList = [...existingList, app];
     } else {
       updatedList.push(app);
     }
     localStorage.setItem("Installed", JSON.stringify(updatedList));
+    setDisable(true);
+    MySwal.fire({
+      icon: "success",
+      title: "App installed successfully!",
+      showConfirmButton: false,
+      timer: 1500,
+    });
   };
 
   //........ ....................................................................
@@ -75,9 +94,12 @@ const AppDetails = () => {
         </div>
         <button
           onClick={handleInstalledApp}
-          className="btn mt-5 bg-[#00D390] text-white"
+          disabled={isDisabled}
+          className={`btn mt-5 bg-[#00D390] text-white`}
         >
-          Install Now <span>({size})</span>
+          {" "}
+          {isDisabled ? "Installed" : "Install Now"}
+          <span>({size})</span>
         </button>
       </div>
       <div className="mt-5 h-[1px] bg-gray-400 w-full"></div>

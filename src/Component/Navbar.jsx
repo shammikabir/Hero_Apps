@@ -1,9 +1,15 @@
 import React from "react";
 import logoimg from "../assets/logo.png";
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 import { FaGithub } from "react-icons/fa";
+import useCustomHook from "../hooks/useCustomHook";
+import LoadingSpinner from "./loadingSpinner";
 
 const Navbar = () => {
+  const { loading, handleNavigation } = useCustomHook();
+  const navigate = useNavigate();
+  if (loading) return <LoadingSpinner />;
+
   return (
     <div className="navbar bg-base-100 shadow-sm mb-10 ">
       <div className="navbar-start lg:container">
@@ -29,21 +35,24 @@ const Navbar = () => {
             tabIndex={0}
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
-            <Link to="/" className="px-5 hover:underline hover:text-[#632EE3]">
+            <button
+              onClick={() => handleNavigation(navigate, "/")}
+              className="px-5 hover:underline hover:text-[#632EE3]"
+            >
               Home
-            </Link>
-            <Link
-              to="/Details"
+            </button>
+            <button
+              onClick={() => handleNavigation(navigate, "/Allapp")}
               className="px-5 hover:underline hover:text-[#632EE3]"
             >
               Apps
-            </Link>
-            <Link
-              to="/InstalledApp"
-              className="hover:underline hover:text-[#632EE3]"
+            </button>
+            <button
+              onClick={() => handleNavigation(navigate, "/InstalledApp")}
+              className="px-5 hover:underline hover:text-[#632EE3]"
             >
               Installation
-            </Link>
+            </button>
           </div>
         </div>
         <img
@@ -51,25 +60,30 @@ const Navbar = () => {
           alt=""
           className="lg:w-9 w-6 md:ml-[90px] ml-[-5px]"
         />
-        <a className=" lg:text-xl text-sm text-[#9F62F2] px-2">HERO.IO</a>
+        <a className=" lg:text-xl text-sm text-[#9F62F2] px-2 font-semibold">
+          HERO.IO
+        </a>
       </div>
       <div className="navbar  hidden lg:flex">
         <div className="menu menu-horizontal font-semibold text-[16px]">
-          <Link to="/" className="px-5 hover:underline hover:text-[#632EE3]">
+          <button
+            onClick={() => handleNavigation(navigate, "/")}
+            className="px-5 hover:underline hover:text-[#632EE3]"
+          >
             Home
-          </Link>
-          <Link
-            to="/Details"
+          </button>
+          <button
+            onClick={() => handleNavigation(navigate, "/Allapp")}
             className="px-5 hover:underline hover:text-[#632EE3]"
           >
             Apps
-          </Link>
-          <Link
-            to="/InstalledApp"
-            className="hover:underline hover:text-[#632EE3]"
+          </button>
+          <button
+            onClick={() => handleNavigation(navigate, "/InstalledApp")}
+            className="px-5 hover:underline hover:text-[#632EE3]"
           >
             Installation
-          </Link>
+          </button>
         </div>
       </div>
       <Link

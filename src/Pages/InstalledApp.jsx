@@ -2,7 +2,12 @@ import React, { useEffect, useState } from "react";
 import RatingsChart from "../Component/RatingsChart";
 import { LuDownload } from "react-icons/lu";
 import { FaStar } from "react-icons/fa";
+
+import Swal from "sweetalert2";
+import withReactContent from "sweetalert2-react-content";
+
 const InstalledApp = () => {
+  const MySwal = withReactContent(Swal);
   const [install, setinstall] = useState([]);
   const [sortOrder, setSortOrder] = useState("none");
 
@@ -11,7 +16,8 @@ const InstalledApp = () => {
     const saveList = JSON.parse(localStorage.getItem("Installed"));
     if (saveList) setinstall(saveList);
   }, []);
-  if (!install.length) return <p>No Data Available</p>;
+  if (!install.length)
+    return <p className="text-3xl text-center font-bold">No App Installed</p>;
 
   //  shorting functionality................................................
   const parseDownloads = (value) => {
@@ -33,12 +39,35 @@ const InstalledApp = () => {
 
   // remove functionality..................................................
   const handleRemove = (id) => {
-    const existingList = JSON.parse(localStorage.getItem("Installed"));
-    let updatedList = existingList.filter((a) => a.id !== id);
-    // ui instant update
-    setinstall((prev) => prev.filter((p) => p.id !== id));
-    localStorage.setItem("Installed", JSON.stringify(updatedList));
+    MySwal.fire({
+      title: "Are you sure?",
+      text: "You want to uninstall this app!",
+      icon: "warning",
+      showCancelButton: true,
+      confirmButtonText: "Yes, uninstall it!",
+      cancelButtonText: "No, keep it",
+      reverseButtons: true,
+    }).then((result) => {
+      if (result.isConfirmed) {
+        const existingList =
+          JSON.parse(localStorage.getItem("Installed")) || [];
+        const updatedList = existingList.filter((a) => a.id !== id);
+
+        // UI instant update
+        setinstall((prev) => prev.filter((p) => p.id !== id));
+
+        localStorage.setItem("Installed", JSON.stringify(updatedList));
+
+        MySwal.fire({
+          icon: "success",
+          title: "App uninstalled successfully!",
+          showConfirmButton: false,
+          timer: 1500,
+        });
+      }
+    });
   };
+
   //.....................................................................
   return (
     <div className="md:mx-32 mx-4">

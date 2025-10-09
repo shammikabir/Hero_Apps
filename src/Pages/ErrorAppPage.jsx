@@ -1,5 +1,6 @@
 import React from "react";
 import errorAppimg from "../assets/App-Error.png";
+import Footer from "../Component/Footer";
 const ErrorAppPage = () => {
   return (
     <div>
