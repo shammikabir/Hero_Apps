@@ -5,7 +5,7 @@ const useCustomHook = () => {
   const [apps, setapps] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-
+  const [active, setActive] = useState("/");
   useEffect(() => {
     setLoading(true);
     axios("../Alldata.json")
@@ -20,6 +20,7 @@ const useCustomHook = () => {
   }, []);
 
   const handleNavigation = (navigate, path) => {
+    setActive(path);
     setLoading(true);
     setTimeout(() => {
       navigate(path);
@@ -27,7 +28,7 @@ const useCustomHook = () => {
     }, 150);
   };
 
-  return { apps, loading, error, handleNavigation };
+  return { apps, loading, error, handleNavigation, active };
 };
 
 export default useCustomHook;

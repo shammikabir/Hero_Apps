@@ -48,7 +48,7 @@
     "description": "TaskMaster is a powerful productivity tool that helps you manage your tasks efficiently. Create to-do lists and categorize tasks for better organization. Set priorities and deadlines to stay on track. Receive reminders to complete urgent tasks. Track your progress with detailed analytics. Collaborate with team members for shared projects. Add notes and attachments to tasks for clarity. Use recurring tasks for daily routines. Customize themes and interface for a personal touch. TaskMaster syncs across all your devices. It helps reduce stress by keeping your work organized. Ideal for students, professionals, and project managers. Integrate with calendar apps to visualize your schedule. Filter tasks by categories or deadlines. Set custom notifications to stay alert. Review completed tasks and gain insights. Organize tasks by projects or personal goals. Track long-term performance trends. TaskMaster empowers productivity through structured planning. Always have your tasks accessible anywhere. Suitable for both personal and professional use.",
     "size": "322 MB",
     "reviews": "12k",
-    "ratingAvg": 4.3,
+    "ratingAvg": 5,
     "downloads": "130M",
     "ratings": [
       { "name": "1 star", "count": 80 },
@@ -86,7 +86,7 @@
     "description": "RecipeBook is the perfect app for cooking enthusiasts. Discover thousands of recipes from all over the world. Save your favorite recipes for quick access. Follow step-by-step cooking instructions. Add your own recipes and share with friends. Browse recipes by ingredients, cuisine, or difficulty. Track your cooking history and achievements. Watch video tutorials for complex dishes. Plan weekly meal schedules efficiently. Receive nutritional information for each recipe. Get tips for meal prep and storage. Filter recipes by dietary preferences like vegan or gluten-free. Create shopping lists from recipes instantly. Share your creations on social media. Engage with a community of fellow food lovers. Rate and review recipes for others to see. Try seasonal and trending recipes. Receive daily recipe recommendations. Perfect for beginners and expert chefs alike. Explore curated collections and featured dishes.",
     "size": "553 MB",
     "reviews": "28k",
-    "ratingAvg": 4.4,
+    "ratingAvg": 5,
     "downloads": "13M",
     "ratings": [
       { "name": "1 star", "count": 150 },
@@ -126,7 +126,7 @@
     "description": "TravelMate is your ultimate travel companion. Plan trips with detailed itineraries and maps. Discover hidden gems and popular destinations. Book flights, hotels, and local transport directly. Track your travel expenses for budgeting. Receive travel tips and safety alerts. Save favorite destinations for future reference. Get personalized recommendations based on your preferences. Share your trips and experiences with friends. Use offline maps and guides when traveling abroad. Track weather and local events for better planning. Join travel communities for advice and stories. Create photo albums for memories. Get reminders for bookings and check-ins. Explore cultural events and local cuisine. Receive language tips and translations. Set travel goals and track progress. TravelMate helps organize documents and tickets. Plan weekend getaways or long vacations effortlessly. It turns travel planning into a fun experience.",
     "size": "355 MB",
     "reviews": "32k",
-    "ratingAvg": 4.6,
+    "ratingAvg": 5,
     "downloads": "34M",
     "ratings": [
       { "name": "1 star", "count": 120 },
@@ -214,7 +214,7 @@
   },
   {
     "image": "../Assets/photo.png",
-    "title": "PhotoEdit Pro",
+    "title": "PhotoEdit",
     "companyName": "SnapWorks",
     "id": 12,
     "shortDesc": "Edit photos professionally",
@@ -256,7 +256,7 @@
     "title": "LangLearn",
     "companyName": "LinguaTech",
     "id": 14,
-    "shortDesc": "Learn languages interactively",
+    "shortDesc": "Learn languages easily",
     "description": "LangLearn makes language learning engaging and fun. Master vocabulary, grammar, and pronunciation with AI-powered lessons. Practice real-life conversations using voice recognition. Track your daily progress and achievements. Compete with friends to stay motivated. Access offline lessons anytime. Learn from native speakers through audio and video sessions. Customize your learning pace and difficulty level. Receive instant feedback on pronunciation and grammar. Explore culture-based lessons for deeper understanding. LangLearn supports over 25 global languages. Get daily word challenges to build consistency. Earn certificates for each course completed. Ideal for students, travelers, and professionals seeking language fluency.",
     "size": "612 MB",
     "reviews": "67k",
@@ -317,7 +317,7 @@
     "description": "ShopSmart helps you save money with exclusive deals and discounts. Compare prices from top e-commerce sites instantly. Track product prices and get notified of drops. Browse trending items and customer favorites. Add items to your wishlist for quick access. Scan barcodes to find cheaper alternatives. Earn cashback and loyalty rewards. Shop securely with multiple payment options. Filter products by brand, rating, and price. Receive daily deals curated for your interests. ShopSmart ensures a smooth and enjoyable shopping experience. Stay updated with flash sales and seasonal offers. Perfect for smart buyers looking for great savings.",
     "size": "534 MB",
     "reviews": "83k",
-    "ratingAvg": 4.5,
+    "ratingAvg":5,
     "downloads": "150M",
     "ratings": [
       { "name": "1 star", "count": 240 },
@@ -345,7 +345,45 @@
       { "name": "4 star", "count": 950 },
       { "name": "5 star", "count": 5110 }
     ]
-  }
+  },
+  {
+  "image": "../Assets/meditation.png",
+  "title": "MeditateNow",
+  "companyName": "ZenLife",
+  "id": 13,
+  "shortDesc": "Daily meditation ",
+  "description": "MeditateNow helps you practice daily meditation with guided sessions. Choose from different meditation lengths and techniques. Track your progress and streaks over time. Receive calming reminders and tips for mindfulness. Integrates with health apps to monitor stress and sleep. Suitable for beginners and advanced meditators. Join global meditation challenges and connect with a mindful community. Customize background sounds for a soothing experience. Learn breathing exercises, visualization, and relaxation techniques. MeditateNow promotes mental clarity, focus, and emotional well-being. Perfect for reducing stress and increasing mindfulness in your daily life.",
+  "size": "210 MB",
+  "reviews": "12k",
+  "ratingAvg": 4.7,
+  "downloads": "8M",
+  "ratings": [
+    { "name": "1 star", "count": 50 },
+    { "name": "2 star", "count": 30 },
+    { "name": "3 star", "count": 80 },
+    { "name": "4 star", "count": 220 },
+    { "name": "5 star", "count": 950 }
+  ]
+},
+{
+  "image": "../Assets/unnamed (1).png",
+  "title": "FinanceTracker",
+  "companyName": "MoneyWise",
+  "id": 14,
+  "shortDesc": "Track your expenses",
+  "description": "FinanceTracker helps you manage your personal finances easily. Record income and expenses, categorize them, and generate detailed reports. Set monthly budgets and track spending habits. Receive alerts for overspending and bill reminders. Sync across devices and secure your data with password or fingerprint. Analyze trends to improve financial decisions. Supports multiple accounts and currencies. Visualize data through charts and graphs. Export reports in PDF or CSV. FinanceTracker makes budgeting simple and helps you save money efficiently. Ideal for students, professionals, and families.",
+  "size": "180 MB",
+  "reviews": "20k",
+  "ratingAvg": 5,
+  "downloads": "15M",
+  "ratings": [
+    { "name": "1 star", "count": 60 },
+    { "name": "2 star", "count": 40 },
+    { "name": "3 star", "count": 90 },
+    { "name": "4 star", "count": 300 },
+    { "name": "5 star", "count": 1100 }
+  ]
+}
 ]
 
 

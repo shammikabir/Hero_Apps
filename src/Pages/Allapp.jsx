@@ -21,7 +21,7 @@ const Allapp = () => {
     // Set new timeout
     window.searchTimeout = setTimeout(() => {
       setSearchLoading(false);
-    }, 200);
+    }, 340);
   };
 
   const term = search.trim().toLocaleLowerCase();
@@ -56,8 +56,12 @@ const Allapp = () => {
         </div>
         {loading || searchLoading ? (
           <LoadingSpinner></LoadingSpinner>
+        ) : searchedApp.length === 0 ? (
+          <p className="text-center text-gray-500 text-xl mt-10">
+            No apps found
+          </p>
         ) : (
-          <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-5 lg:mx-32 md:mx-10 mx-4">
+          <div className="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 gap-5 lg:mx-32 md:mx-10 mx-4">
             {searchedApp.map((apps) => (
               <Card key={apps.id} apps={apps}></Card>
             ))}

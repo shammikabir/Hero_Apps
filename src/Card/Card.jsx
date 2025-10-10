@@ -11,11 +11,11 @@ const Card = ({ apps }) => {
     <div>
       <Link
         to={`/AppDetails/${id}`}
-        className="card shadow border border-gray-200 bg-white"
+        className="card lg:w-[300px] w-full shadow border border-gray-200 bg-white"
       >
         <div className="p-5">
-          <img src={image} alt="" className="w-full h-[300px]" />
-          <p className="mt-3 mb-4 font-semibold text-[18px]">
+          <img src={image} alt="" className="w-full h-[200px]" />
+          <p className="mt-3 mb-4 font-semibold text-[14px]">
             {title} : {shortDesc}
           </p>
           <div className="flex justify-between items-center">

@@ -10,7 +10,7 @@ import { SiTicktick } from "react-icons/si";
 
 const Home = () => {
   const { apps } = useCustomHook();
-  const featuredApps = apps.slice(0, 9);
+  const featuredApps = apps.slice(0, 8);
 
   return (
     <div>
@@ -51,7 +51,7 @@ const Home = () => {
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
-      <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 lg:mx-35  md:mx-10 mx-4  gap-7">
+      <div className="grid lg:grid-cols-4 md:grid-cols-2 grid-cols-1 lg:mx-35  md:mx-10 mx-4  gap-7">
         {featuredApps.map((apps) => (
           <Card key={apps.id} apps={apps}></Card>
         ))}
