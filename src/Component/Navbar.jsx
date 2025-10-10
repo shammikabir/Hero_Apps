@@ -12,7 +12,7 @@ const Navbar = () => {
 
   return (
     <div className="navbar bg-base-100 shadow-sm mb-10 ">
-      <div className="navbar-start lg:container">
+      <div className="navbar-start lg:mx-12 md:mx-5 mx-4">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
             <svg
@@ -88,7 +88,7 @@ const Navbar = () => {
       </div>
       <Link
         to="https://github.com/shammikabir/Hero_Apps"
-        className="btn bg-gradient-to-l from-[#632EE3] to-[#9F62F2] text-white md:mr-[90px] ml-[65px] md:btn-md btn-sm mx-auto"
+        className="btn bg-gradient-to-l from-[#632EE3] to-[#9F62F2] text-white lg:mx-25 md:ml-40 ml-10  md:btn-md btn-sm "
       >
         {" "}
         <FaGithub />

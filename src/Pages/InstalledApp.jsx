@@ -70,7 +70,7 @@ const InstalledApp = () => {
 
   //.....................................................................
   return (
-    <div className="md:mx-32 mx-4">
+    <div className="lg:mx-32 md:mx-10 mx-4">
       <div className="text-center">
         <h1 className="text-[55px] font-semibold">Our All Applications</h1>
         <p className="text-gray-400">

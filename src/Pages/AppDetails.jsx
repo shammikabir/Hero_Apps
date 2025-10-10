@@ -121,7 +121,6 @@ const AppDetails = () => {
       <div className="mt-5 h-[1px] bg-gray-400 w-full"></div>
       <h1 className="font-semibold text-2xl mb-2">Description</h1>
       <p className="text-gray-600">{description}</p>
-      <ErrorAppPage></ErrorAppPage>
     </div>
   );
 };

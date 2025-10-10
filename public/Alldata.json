@@ -1,6 +1,8 @@
+
+
 [
   {
-    "image": "/assets/demo-app (2).webp",
+    "image": "../Assets/demo-app (2).webp",
     "title": "Forest",
     "companyName": "Forest Inc.",
     "id": 1,
@@ -19,7 +21,7 @@
     ]
   },
   {
-    "image": "/assets/demo-app (1).webp",
+    "image": "../Assets/demo-app (1).webp",
     "title": "MusicWave",
     "companyName": "BeatFlow Inc.",
     "id": 2,
@@ -38,7 +40,7 @@
     ]
   },
   {
-    "image": "/assets/demo-app (4).webp",
+    "image": "../Assets/demo-app (4).webp",
     "title": "TaskMaster",
     "companyName": "FocusSoft",
     "id": 3,
@@ -57,7 +59,7 @@
     ]
   },
   {
-    "image": "/assets/demo-app (3).webp",
+    "image": "../Assets/demo-app (3).webp",
     "title": "FitBuddy",
     "companyName": "ActiveLife",
     "id": 4,
@@ -76,7 +78,7 @@
     ]
   },
   {
-    "image": "/assets/demo-app (5).webp",
+    "image": "../Assets/demo-app (5).webp",
     "title": "RecipeBook",
     "companyName": "Cookify",
     "id": 5,
@@ -95,7 +97,7 @@
     ]
   },
   {
-    "image": "/assets/demo-app (6).webp",
+    "image": "../Assets/demo-app (6).webp",
     "title": "Learnify",
     "companyName": "EduSmart",
     "id": 6,
@@ -116,7 +118,7 @@
 
   
   {
-    "image": "/assets/1723035643350.jfif",
+    "image": "../Assets/share.jpg",
     "title": "TravelMate",
     "companyName": "Wanderlust Co.",
     "id": 7,
@@ -135,7 +137,7 @@
     ]
   },
   {
-    "image": "/assets/vyH4MBKLQSO86fvfIXkeaQ.webp",
+    "image": "../Assets/vyH4MBKLQSO86fvfIXkeaQ.webp",
     "title": "NotePlus",
     "companyName": "SmartNotes",
     "id": 8,
@@ -154,7 +156,7 @@
     ]
   },
   {
-    "image": "/assets/150x150bb.jpg",
+    "image": "../Assets/150x150bb.jpg",
     "title": "DailyYoga",
     "companyName": "ZenWellness",
     "id": 9,
@@ -173,7 +175,7 @@
     ]
   },
   {
-    "image": "/assets/TIME.COM-Weather-apps.webp",
+    "image": "../Assets/TIME.COM-Weather-apps.webp",
     "title": "WeatherNow",
     "companyName": "ClimateTech",
     "id": 10,
@@ -192,7 +194,7 @@
     ]
   },
   {
-    "image": "/assets/apps.57486.21b85164-8309-482d-affd-8beb8d39a3b0.2598e38c-393f-4418-8c17-b8ca2c18e025.161a15ca-44a1-4250-82ea-9c61737ae541.png",
+    "image": "../Assets/apps.57486.21b85164-8309-482d-affd-8beb8d39a3b0.2598e38c-393f-4418-8c17-b8ca2c18e025.161a15ca-44a1-4250-82ea-9c61737ae541.png",
     "title": "MindJournal",
     "companyName": "ReflectiveApps",
     "id": 11,
@@ -211,7 +213,7 @@
     ]
   },
   {
-    "image": "/assets/photo.png",
+    "image": "../Assets/photo.png",
     "title": "PhotoEdit Pro",
     "companyName": "SnapWorks",
     "id": 12,
@@ -231,7 +233,7 @@
   },
 
   {
-    "image": "/assets/ilstr-2.png",
+    "image": "../Assets/ilstr-2.png",
     "title": "BudgetWise",
     "companyName": "FinSmart",
     "id": 13,
@@ -250,7 +252,7 @@
     ]
   },
   {
-    "image": "/assets/OIP.jfif",
+    "image": "../Assets/OIP.jpg",
     "title": "LangLearn",
     "companyName": "LinguaTech",
     "id": 14,
@@ -269,7 +271,7 @@
     ]
   },
   {
-    "image": "/assets/health.jpg",
+    "image": "../Assets/health.jpg",
     "title": "HealthMate",
     "companyName": "WellTech",
     "id": 15,
@@ -288,7 +290,7 @@
     ]
   },
   {
-    "image": "/assets/book.jfif",
+    "image": "./Assets/book.jpg",
     "title": "BookVerse",
     "companyName": "Readify",
     "id": 16,
@@ -307,7 +309,7 @@
     ]
   },
   {
-    "image": "/assets/unnamed.png",
+    "image": "../Assets/unnamed.png",
     "title": "ShopSmart",
     "companyName": "Dealify",
     "id": 17,
@@ -326,7 +328,7 @@
     ]
   },
   {
-    "image": "/assets/headspace-1.webp",
+    "image": "../Assets/headspace-1.webp",
     "title": "CalmSpace",
     "companyName": "MindEase",
     "id": 18,

@@ -51,7 +51,7 @@ const Home = () => {
           Explore All Trending Apps on the Market developed by us
         </p>
       </div>
-      <div className="grid md:grid-cols-3 grid-cols-1 md:mx-35 mx-4  gap-7">
+      <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 lg:mx-35  md:mx-10 mx-4  gap-7">
         {featuredApps.map((apps) => (
           <Card key={apps.id} apps={apps}></Card>
         ))}

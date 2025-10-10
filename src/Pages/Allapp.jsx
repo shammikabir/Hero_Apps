@@ -39,7 +39,7 @@ const Allapp = () => {
         </p>
       </div>
       <div>
-        <div className="flex  justify-between md:mx-35 mx-4 font-semibold text-xl mb-5 mt-20">
+        <div className="flex  justify-between lg:mx-35 md:mx-10 mx-4 font-semibold text-xl mb-5 mt-20">
           <h2>({searchedApp.length}) Apps found</h2>
 
           {
@@ -57,7 +57,7 @@ const Allapp = () => {
         {loading || searchLoading ? (
           <LoadingSpinner></LoadingSpinner>
         ) : (
-          <div className="grid md:grid-cols-3  grid-cols-1 gap-5 md:mx-32 mx-4">
+          <div className="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-5 lg:mx-32 md:mx-10 mx-4">
             {searchedApp.map((apps) => (
               <Card key={apps.id} apps={apps}></Card>
             ))}
